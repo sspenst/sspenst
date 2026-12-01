@@ -47,6 +47,12 @@ export default function Index() {
           <p>
             Feel free to connect through <FaviconLink faviconClassName='dark:invert' faviconHref='/github.svg' href='https://github.com/sspenst'>GitHub</FaviconLink>, <FaviconLink href='https://linkedin.com/in/sspenst'>LinkedIn</FaviconLink>, or <a className='whitespace-nowrap font-medium hover:text-orange-500 dark:hover:text-orange-400 transition' href='mailto:spencerspenst@gmail.com'><EnvelopeIcon aria-hidden='true' className='inline-block w-4 h-4 mr-1 align-[-0.125em]' />email</a>!
           </p>
+          <blockquote className='ml-6 text-black dark:text-white'>
+            <p>
+              <span className='italic'>&ldquo;And whatever you do, whether in word or deed, do it all in the name of the Lord Jesus, giving thanks to God the Father through him.&rdquo;</span>{' '}
+              <cite className='whitespace-nowrap not-italic'>&mdash; Colossians 3:17</cite>
+            </p>
+          </blockquote>
           <p className='text-end text-neutral-500'>
             Updated December 1, 2026
           </p>
