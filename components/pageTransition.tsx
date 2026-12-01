@@ -129,17 +129,19 @@ export function PageTransition({ children }: { children: ReactNode }) {
 }
 
 interface TransitionLinkProps {
+  'aria-current'?: React.AriaAttributes['aria-current'];
   children: ReactNode;
   className?: string;
   href: string;
 }
 
-export function TransitionLink({ children, className, href }: TransitionLinkProps) {
+export function TransitionLink({ 'aria-current': ariaCurrent, children, className, href }: TransitionLinkProps) {
   const router = useRouter();
   const { startTransition } = usePageTransition();
 
   return (
     <Link
+      aria-current={ariaCurrent}
       className={className}
       href={href}
       onNavigate={event => {
